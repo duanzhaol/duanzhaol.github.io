@@ -11,15 +11,15 @@ I am a first-year Ph.D. student at Tianjin University, advised by [Prof. Laiping
 My research lies in systems for AI, spanning serverless computing, LLM serving, and embodied infrastructure.
 
 
-# Publication
-1. **μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs**  
-   *Authors:*  Wenhao Huang, **Zhaolin Duan**, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, Keqiu Li.<br>
-   *Conference:* HPCA 2026.
-2. **Tandem: Unlocking Copy Engines for Reduction Collectives**  
+# Publications
+1. **Tandem: Unlocking Copy Engines for Reduction Collectives**  
    *Authors:*  Yuhang Zhang, Laiping Zhao, **Zhaolin Duan**, Yiming Li, Fupeng Li, Sheng Chen, Zhibin Yu, Keqiu Li.<br>
    *Conference:* HPCA 2027.
+2. **μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs**  
+   *Authors:*  Wenhao Huang, **Zhaolin Duan**, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, Keqiu Li.<br>
+   *Conference:* HPCA 2026.
 3. **Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs**  
-   *Authors:*  Zhicheng Li, Yangyu zhang, **Zhaolin Duan**, Jiacheng Zhao, Xinyu Liu, Siqi Li, Shuoming Zhang, Shuaijiang Li, Donglin Yu, Yuan Wen, Chunwei Xia, Xiyu Shi, Huimin Cui.<br>
+   *Authors:*  Zhicheng Li, Yangyu Zhang, **Zhaolin Duan**, Jiacheng Zhao, Xinyu Liu, Siqi Li, Shuoming Zhang, Shuaijiang Li, Donglin Yu, Yuan Wen, Chunwei Xia, Xiyu Shi, Huimin Cui.<br>
    *Conference:* ISCA 2026.
 4. **iRoute: Local Routing Table-based Workflow Management in Serverless Computing**  
    *Authors:*  Yiming Li, Laiping Zhao, Zhiyuan Su, Guowei Liu, Wenhao Huang, Kang Chen, **Zhaolin Duan**, Jingjie Zong, Wenxin Li, Deze Zeng, Dong Zhang, Wenyu Qu.<br>
