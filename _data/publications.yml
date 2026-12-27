@@ -1,0 +1,51 @@
+- id: tandem
+  venue: HPCA ’27
+  title: "Tandem: Unlocking Copy Engines for Reduction Collectives"
+  authors: Yuhang Zhang, Laiping Zhao, Zhaolin Duan, Yiming Li, Fupeng Li, Sheng Chen, Zhibin Yu, Keqiu Li
+  bibtex: https://clouduv.cn/en/publication/confhpca-zhang-tandem-2027/cite.bib
+
+- id: llmtuner
+  venue: IEEE TC
+  title: "Taming Peta-Scale Configuration Spaces: Auto-Tuning to Enhance LLM Serving by LLMTuner"
+  authors: Zhaolin Duan, Yuhao Zhang, Wenhao Huang, Yiming Zhang, Deze Zeng, Laiping Zhao, Yitao Hu, Wenxin Li, Yiming Li, Yihan Wang, Keqiu Li
+  status: IEEE Transactions on Computers · Accepted
+
+- id: ushare
+  venue: HPCA ’26
+  title: "μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs"
+  authors: Wenhao Huang, Zhaolin Duan, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, Keqiu Li
+  doi: 10.1109/HPCA68181.2026.11408561
+  bibtex: https://clouduv.cn/en/publication/dblp-confhpca-huang-dzzwlwctczll-26/cite.bib
+
+- id: symbiotic
+  venue: ISCA ’26
+  title: "Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs"
+  authors: Zhicheng Li, Jiacheng Zhao, Yangyu Zhang, Zhaolin Duan, Xinyu Liu, Siqi Li, Shuoming Zhang, Shuaijiang Li, Donglin Yu, Yuan Wen, Chunwei Xia, Xiyu Shi, Huimin Cui
+  doi: 10.1109/isca66397.2026.00173
+  pdf: https://zhangshuoming990105.github.io/_pdfs/isca2026_resonator.pdf
+
+- id: iroute
+  venue: EuroSys ’26
+  title: "iRoute: Local Routing Table-based Workflow Management in Serverless Computing"
+  authors: Yiming Li, Laiping Zhao, Zhiyuan Su, Guowei Liu, Wenhao Huang, Kang Chen, Zhaolin Duan, Jingjie Zong, Wenxin Li, Deze Zeng, Dong Zhang, Wenyu Qu
+  doi: 10.1145/3767295.3769318
+  bibtex: https://clouduv.cn/en/publication/dblp-confeurosys-li-zslhcdzlzzq-26/cite.bib
+
+- id: fuyao
+  venue: ASPLOS ’24
+  title: "FUYAO: DPU-enabled Direct Data Transfer for Serverless Computing"
+  authors: Guowei Liu, Laiping Zhao, Yiming Li, Zhaolin Duan, Sheng Chen, Yitao Hu, Zhiyuan Su, Wenyu Qu
+  doi: 10.1145/3620666.3651327
+  bibtex: https://clouduv.cn/en/publication/dblp-confasplos-liu-zldchsq-24/cite.bib
+
+- id: photia
+  venue: HPCC ’24
+  title: "Photia: Cross-Layer Cache Optimization for Function Startup in Serverless Computing"
+  authors: Zhaolin Duan, Yanan Yang, Laiping Zhao
+  doi: 10.1109/hpcc64274.2024.00112
+
+- id: session
+  venue: HPCC ’24
+  title: "Strong Session Serializability for Serverless Computing"
+  authors: Yinghao Zhao, Zhaolin Duan, Shihao Wu, Yanan Yang, Guowei Liu, Laiping Zhao
+  doi: 10.1109/hpcc64274.2024.00095

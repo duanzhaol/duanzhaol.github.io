@@ -1,0 +1,82 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+</head>
+<body id="top">
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="#top">{{ site.name }}</a>
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      {% if site.author.cv %}<a href="{{ site.author.cv }}">CV</a>{% endif %}
+    </nav>
+  </header>
+  <main>
+    <aside>
+      <img src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="Portrait of {{ site.name }}" width="168" height="168">
+      <div>
+        <h1>{{ site.name }} <span lang="zh">{{ site.social.alternate_name }}</span></h1>
+        Ph.D. Student<br>{{ site.author.employer }}<br>{{ site.author.location }}
+      </div>
+      <div class="links">
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="https://clouduv.cn/en/author/zhaolin-duan/">TankSys profile</a>
+        {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}">Scholar</a>{% endif %}
+        {% if site.author.dblp %}<a href="{{ site.author.dblp }}">DBLP</a>{% endif %}
+      </div>
+    </aside>
+    <div>
+      <section id="about">
+        <h2>About me</h2>
+        {{ content }}
+      </section>
+      <section id="news">
+        <h2>News</h2>
+        <ul>
+          <li><time datetime="2026-12">Dec 2026</time><span><a href="#llmtuner">LLMTuner</a> was accepted by IEEE Transactions on Computers.</span></li>
+          <li><time datetime="2026">2026</time><span><a href="#tandem">Tandem</a> was accepted to HPCA 2027.</span></li>
+          <li><time datetime="2026">2026</time><span><a href="#symbiotic">Symbiotic MLLM Serving</a> appeared at ISCA 2026.</span></li>
+          <li><time datetime="2026">2026</time><span><a href="#iroute">iRoute</a> appeared at EuroSys 2026.</span></li>
+        </ul>
+      </section>
+      <section id="publications">
+        <h2>Publications</h2>
+        {% assign highlighted = site.name | prepend: '<strong>' | append: '</strong>' %}
+        {% for paper in site.data.publications %}
+        <article id="{{ paper.id }}">
+          <span class="venue">{{ paper.venue }}</span>
+          <div>
+            <h3>{{ paper.title | escape }}</h3>
+            <p>{{ paper.authors | escape | replace: site.name, highlighted }}</p>
+            {% if paper.status %}<em>{{ paper.status }}</em>{% endif %}
+            <div class="links">
+              {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
+              {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+              {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
+              {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </section>
+    </div>
+  </main>
+  <footer>
+    <span>© {{ site.time | date: '%Y' }} {{ site.name }}</span>
+    <div class="links">
+      {% include footer/custom.html %}
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  {% include analytics.html %}
+</body>
+</html>
