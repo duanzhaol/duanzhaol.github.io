@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Zhaolin Duan (段兆麟) - Tianjin University"
 author_profile: true
 redirect_from: 
   - /about/

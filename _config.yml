@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Zhaolin Duan / Personal Homepage"
 title_separator          : "-"
 name                     : &name "Zhaolin Duan"
-description              : &description "Zhaolin Duan - Ph.D. student at Tianjin University working on systems for AI, serverless computing, LLM serving, and embodied infrastructure."
+description              : &description "Zhaolin Duan (段兆麟) is a Ph.D. student at Tianjin University researching systems for AI, serverless computing, LLM serving, and embodied infrastructure."
 url                      : https://duanzhaol.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "duanzhaol/duanzhaol.github.io"
@@ -129,10 +129,11 @@ og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-
+  type: Person
+  alternate_name: "段兆麟"
+  affiliation: "Tianjin University"
+  links:
+    - "https://github.com/duanzhaol"
 
 # Analytics
 analytics:
@@ -172,6 +173,10 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
   - node_modules
   - package.json
   - tmp
